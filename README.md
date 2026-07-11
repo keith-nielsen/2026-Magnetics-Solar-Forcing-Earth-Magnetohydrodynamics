@@ -4,8 +4,7 @@
 [![Last Commit](https://img.shields.io/github/last-commit/keith-nielsen/2026-Sun-Earth-Magnetic-Coupling)](https://github.com/keith-nielsen/2026-Sun-Earth-Magnetic-Coupling)
 [![Paper Compilation](https://github.com/keith-nielsen/2026-Sun-Earth-Magnetic-Coupling/actions/workflows/paper.yml/badge.svg)](.github/workflows/paper.yml)
 
-> **Author:** Keith Nielsen (independent researcher) · **Status:** Preprint in
-> preparation for submission to a peer-reviewed journal.
+> **Author:** Keith Nielsen (independent researcher, [ORCID 0009-0003-7379-3347](https://orcid.org/0009-0003-7379-3347)) · **Status:** Preprint in preparation — currently revising the mathematical analysis.
 
 ## Overview
 

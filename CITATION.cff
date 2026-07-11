@@ -3,7 +3,7 @@ message: "If you reference this work, please cite it as below."
 authors:
   - family-names: Nielsen
     given-names: Keith
-    # orcid: "https://orcid.org/0000-0000-0000-0000"  # TODO: add ORCID
+    orcid: "https://orcid.org/0009-0003-7379-3347"
 title: "Sun-Earth Magnetic Coupling: A Unified Energy Framework for Solar Forcing of the Earth's Interior"
 abstract: >-
   A unified framework proposing that a fraction of solar magnetic energy couples
